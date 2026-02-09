@@ -1,0 +1,5 @@
+{
+  "name": "TBDY 2018 Frame Analyzer",
+  "description": "A 2D Structural Frame Analysis tool with TBDY 2018 Capacity Design checks using Matrix Displacement Method.",
+  "requestFramePermissions": []
+}
